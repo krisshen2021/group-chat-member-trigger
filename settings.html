@@ -1,0 +1,38 @@
+<div id="group-chat-member-trigger-settings">
+    <div class="inline-drawer">
+        <div class="inline-drawer-toggle inline-drawer-header">
+            <b data-i18n="ext_group_chat_member_trigger_name">[Muffin] Group Chat Member Trigger</b>
+            <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+        </div>
+        <div class="inline-drawer-content">
+            <div class="checkbox_item">
+                <input id="gcmt_enabled" type="checkbox" />
+                <label for="gcmt_enabled" data-i18n="ext_group_chat_member_trigger_enable">Enable Extension</label>
+            </div>
+            <small class="description" data-i18n="ext_group_chat_member_trigger_enable_desc">
+                When enabled, this extension will take control of the group chat reply strategy. It will trigger members mentioned with '@' in a message. If no one is mentioned, the last speaker will be triggered.
+            </small>
+            <div class="setting_item">
+                <label for="gcmt_first_member_delay" data-i18n="ext_group_chat_member_trigger_first_delay">First Member Delay (seconds)</label>
+                <input id="gcmt_first_member_delay" type="number" class="text_pole" min="1" step="1" />
+            </div>
+            <small class="description" data-i18n="ext_group_chat_member_trigger_first_delay_desc">
+                The delay before the first member responds when triggered by a user message. Minimum: 1 second.
+            </small>
+            <div class="setting_item">
+                <label for="gcmt_user_trigger_delay" data-i18n="ext_group_chat_member_trigger_user_delay">User Trigger Delay (seconds)</label>
+                <input id="gcmt_user_trigger_delay" type="number" class="text_pole" min="3" step="1" />
+            </div>
+            <small class="description" data-i18n="ext_group_chat_member_trigger_user_delay_desc">
+                The delay between members when a user mentions multiple members at once. Minimum: 3 seconds.
+            </small>
+            <div class="setting_item">
+                <label for="gcmt_character_trigger_delay" data-i18n="ext_group_chat_member_trigger_char_delay">Character Trigger Delay (seconds)</label>
+                <input id="gcmt_character_trigger_delay" type="number" class="text_pole" min="5" step="1" />
+            </div>
+            <small class="description" data-i18n="ext_group_chat_member_trigger_char_delay_desc">
+                The delay before a character-triggered response is sent. This can prevent characters from looping each other too quickly. Minimum: 5 seconds.
+            </small>
+        </div>
+    </div>
+</div>

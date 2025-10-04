@@ -1,0 +1,10 @@
+{
+    "display_name": "[Muffin] Group chat member trigger",
+    "author": "Kris",
+    "version": "1.0.0",
+    "description": "Automatically triggers a group chat member when mentioned with '@' in a message; if no one is mentioned, it randomly triggers the last speaker.",
+    "tags": ["chat", "utility"],
+    "js": "index.js",
+    "settings": "settings.html",
+    "css": "style.css"
+}

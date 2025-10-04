@@ -1,0 +1,11 @@
+
+#group-chat-member-trigger-settings .description {
+    font-style: italic;
+    color: var(--SmartThemeQuoteColor);
+    background-color: var(--bg1);
+    border-left: 3px solid var(--accent);
+    padding: 8px 12px;
+    margin-top: 4px;
+    margin-bottom: 16px;
+    border-radius: 0 4px 4px 0;
+}
